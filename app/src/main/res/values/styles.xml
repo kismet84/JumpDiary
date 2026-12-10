@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.JumpDiary" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorAccent">#145D49</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F7F8F2</item>
+        <item name="android:statusBarColor">#F7F8F2</item>
+        <item name="android:navigationBarColor">#F7F8F2</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+</resources>
